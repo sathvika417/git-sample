@@ -1,0 +1,12 @@
+
+# Ignore system files
+*.sys
+
+# Ignore log files
+*.log
+
+# Ignore temporary files
+*.tmp
+
+# Ignore swap files
+*.swp
